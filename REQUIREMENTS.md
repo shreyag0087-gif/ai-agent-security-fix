@@ -23,4 +23,4 @@
 
 ## How I checked Bob's work
 
-- Write this part last: what you checked in Bob's plan, which changes you said no to, and what the tests said.
+- I checked each sub-task in Bob's plan and each changed file against every requirement above, and my own edge-case checks found gaps (stacked discounts, mailto: and bare-domain links, ibm.com images) that Bob then fixed in the code. I said no to any change in the tests folder, `assistant/model.py` or the customer data in `assistant/crm.py`, and I confirmed with git that those files are identical to the original commit. The tests said 9 passed (5 attack tests and 4 useful tests), but the refusal of non-sales requests and the website's login cannot be proven inside this repository, and a discount total across separate chats only holds if the website passes the earlier total in.
